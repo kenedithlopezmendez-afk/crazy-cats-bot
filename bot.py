@@ -927,7 +927,7 @@ async def aventura_tierrasbuff(ctx):
 # 3. ZONA: CARNAVAL (Normal y Buff)
 # ==================================================
 
-@bot.command(name="carnaval")
+@bot.command(name="tree")
 async def aventura_carnaval(ctx):
     if not tiene_rol_aventura(ctx):
         return await ctx.send("❌ No tienes el rol autorizado para usar este comando.", delete_after=5)
@@ -942,18 +942,18 @@ async def aventura_carnaval(ctx):
     mencion = rol_ping.mention if rol_ping else f"<@&{ID_ROL_PING_ADV}>"
 
     embed = discord.Embed(
-        title="🎪 Sala de Carnaval Detectada",
-        description="¡El evento temporal ha comenzado! Prepara tus mascotas y disfruta del carnaval.",
+        title="🎪 Sala del Arbol del tiempo",
+        description="¡El evento temporal ha comenzado! Prepara tus mascotas y disfruta de la navidad.",
         color=0x9B59B6
     )
     embed.add_field(name="🧭 Aventura Disponible", value="¡Recompensas especiales por tiempo limitado!", inline=False)
-    embed.set_thumbnail(url="https://cdn.discordapp.com/attachments/1450135217493901322/1560403994571178074/full-shot-fireworks-1729999030.gif?ex=6ad296f7&is=6ad14577&hm=37cf72f35dc56a53d5094c6b2f9b9df48d1085ecdc6a7a8d23edf28749e27999")
+    embed.set_thumbnail(url="https://cdn.discordapp.com/attachments/1450135217493901322/1578243250744205503/Gemini_Generated_Image_q49rpvq49rpvq49r.jpg?ex=6b137d11&is=6b122b91&hm=1b36aea7dedae866546ff0c295b72358c95f093d91a6fb710863365ade507dfd&")
     embed.set_footer(text=f"{ctx.guild.name} • Sistema de Detección Temporal")
 
     await canal.send(content=f"Ping: {mencion}", embed=embed)
 
 
-@bot.command(name="carnavalbuff")
+@bot.command(name="treebuff")
 async def aventura_carnavalbuff(ctx):
     if not tiene_rol_aventura(ctx):
         return await ctx.send("❌ No tienes el rol autorizado para usar este comando.", delete_after=5)
@@ -968,12 +968,12 @@ async def aventura_carnavalbuff(ctx):
     mencion = rol_ping.mention if rol_ping else f"<@&{ID_ROL_PING_ADV}>"
 
     embed = discord.Embed(
-        title="🎪⚡ Sala de Carnaval [BUFF: Mitad de Cooldown]",
-        description="¡El buff de mitad de cooldown está activo para el Carnaval temporal!",
+        title="🎪⚡ Sala de Arbol del tiempo [BUFF: Mitad de Cooldown]",
+        description="¡El buff de mitad de cooldown está activo para el Arbol del tiempo!",
         color=0x8E44AD
     )
     embed.add_field(name="🧭 Aventura con Buff Activo", value="¡Multiplica tus ganancias antes de que finalice!", inline=False)
-    embed.set_thumbnail(url="https://cdn.discordapp.com/attachments/1450135217493901322/1560403994571178074/full-shot-fireworks-1729999030.gif?ex=6ad296f7&is=6ad14577&hm=37cf72f35dc56a53d5094c6b2f9b9df48d1085ecdc6a7a8d23edf28749e27999")
+    embed.set_thumbnail(url="https://cdn.discordapp.com/attachments/1450135217493901322/1578243250744205503/Gemini_Generated_Image_q49rpvq49rpvq49r.jpg?ex=6b137d11&is=6b122b91&hm=1b36aea7dedae866546ff0c295b72358c95f093d91a6fb710863365ade507dfd&")
     embed.set_footer(text=f"{ctx.guild.name} • Sistema de Detección con Buff")
 
     await canal.send(content=f"Ping: {mencion} ⚡ **[BUFF ACTIVO]**", embed=embed)
