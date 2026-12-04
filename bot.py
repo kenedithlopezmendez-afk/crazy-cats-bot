@@ -707,7 +707,7 @@ ID_CANAL_AVISOS = 1445524571750138007    # Canal donde el bot publicará los Emb
 ID_ROL_AVENTURA = 957855794869710859    # Rol a etiquetar (@Aventureros)
 ID_ROL_STAFF = 937028989854298172       # ⚠️ Reemplaza con el ID del rol de Staff
 
-URL_BANNER_LUNA_SANGRE = "https://cdn.discordapp.com/attachments/1477118463943245875/1557111051886002277/Gemini_Generated_Image_4i8sor4i8sor4i8s.jpg?backend=b2&ex=6ac69c2c&is=6ac54aac&hm=c0b3f4a6541a8ad6580cc0c77880c663863d518706bd70cf0e573ef0033c064c&"
+URL_BANNER_LUNA_SANGRE = "https://cdn.discordapp.com/attachments/1450135217493901322/1578243250744205503/Gemini_Generated_Image_q49rpvq49rpvq49r.jpg?ex=6b137d11&is=6b122b91&hm=1b36aea7dedae866546ff0c295b72358c95f093d91a6fb710863365ade507dfd&"
 
 
 # ==================================================
@@ -780,11 +780,11 @@ async def activar_luna_sangre(ctx):
 
     # 🎃 🖼️ Embed con BANNER E IMAGEN
     embed_activo = discord.Embed(
-        title="🎃🔴 • ¡LA LUNA DE SANGRE HA LLEGADO! • 🔴🎃",
+        title="🎃🔴 • ¡EL ARBOL DEL TIEMPO HA LLEGADO! • 🔴🎃",
         description=(
             f"¡Atención {mencion_rol}!\n\n"
-            "🌕🔴 **¡La Luna de Sangre está activa en estos momentos!**\n\n"
-            "⚔️ **Bajo la luna carmesí, las aventuras otorgan mayor probabilidad de objetos raros y valiosos.**\n"
+            "🌕🔴 **¡La Luna de Nochebuena está activa en estos momentos!**\n\n"
+            "⚔️ **Bajo la luna de Nochebuena, las aventuras otorgan mayor probabilidad de objetos raros y valiosos.**\n"
             "¡Envíen a sus mascotas a la aventura ahora mismo antes de que desaparezca!"
         ),
         color=0x8B0000  # Rojo Carmesí
@@ -792,7 +792,7 @@ async def activar_luna_sangre(ctx):
     
     # Se añade la imagen
     embed_activo.set_image(url=URL_BANNER_LUNA_SANGRE)
-    embed_activo.set_footer(text=f"{ctx.guild.name} • Evento Oficial de Luna de Sangre")
+    embed_activo.set_footer(text=f"{ctx.guild.name} • Evento Oficial de Luna de Nochebuena")
 
     await canal_avisos.send(content=f"🚨 {mencion_rol}", embed=embed_activo)
     print(f"✅ Éxito: Comando !luna ejecutado por {ctx.author.name}")
